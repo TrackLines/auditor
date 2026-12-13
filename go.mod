@@ -2,7 +2,7 @@ module github.com/tracklines/auditor
 
 go 1.26.1
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/bugfixes/go-bugfixes v0.19.6
